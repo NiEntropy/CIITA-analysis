@@ -1,0 +1,16 @@
+# Load packages used by the CT26 single-cell analysis.
+
+library(COSG)
+library(harmony)
+
+library(ggsci)
+library(dplyr)
+library(future)
+library(Seurat)
+library(clustree)
+library(cowplot)
+library(data.table)
+library(dplyr)
+library(ggplot2)
+library(patchwork)
+library(stringr)
